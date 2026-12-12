@@ -1,0 +1,55 @@
+{
+  "measurement": {
+    "base": "3fe3b74e1344b09522027ea3b160200f2fdf8218",
+    "merge_base": "3fe3b74e1344b09522027ea3b160200f2fdf8218",
+    "head": "062d0156e15d03a02d45d61f5c6bc3cbf73ed694",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": "lib/flatten.js",
+        "after": "lib/flatten.js",
+        "added": 51,
+        "deleted": 0
+      },
+      {
+        "before": "lib/parser.js",
+        "after": "lib/parser.js",
+        "added": 2,
+        "deleted": 2
+      },
+      {
+        "before": "package-lock.json",
+        "after": "package-lock.json",
+        "added": 11,
+        "deleted": 23
+      },
+      {
+        "before": "package.json",
+        "after": "package.json",
+        "added": 0,
+        "deleted": 1
+      },
+      {
+        "before": "tests/flatten.test.js",
+        "after": "tests/flatten.test.js",
+        "added": 24,
+        "deleted": 0
+      }
+    ],
+    "shares": [
+      {
+        "language": "JavaScript",
+        "added": 77,
+        "deleted": 2
+      },
+      {
+        "language": "JSON",
+        "added": 11,
+        "deleted": 24
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "palette_sha256": "df3607dacd40a0c4dbfb4b0053752953f4b40d060401fe4e42a3d842f6a8a15c",
+  "matplotlib": "3.11.2"
+}

@@ -1,0 +1,127 @@
+{
+  "measurement": {
+    "base": "3fe3b74e1344b09522027ea3b160200f2fdf8218",
+    "merge_base": "3fe3b74e1344b09522027ea3b160200f2fdf8218",
+    "head": "062d0156e15d03a02d45d61f5c6bc3cbf73ed694",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": "lib/flatten.js",
+        "after": "lib/flatten.js",
+        "added": 51,
+        "deleted": 0
+      },
+      {
+        "before": "lib/parser.js",
+        "after": "lib/parser.js",
+        "added": 2,
+        "deleted": 2
+      },
+      {
+        "before": "package-lock.json",
+        "after": "package-lock.json",
+        "added": 11,
+        "deleted": 23
+      },
+      {
+        "before": "package.json",
+        "after": "package.json",
+        "added": 0,
+        "deleted": 1
+      },
+      {
+        "before": "tests/flatten.test.js",
+        "after": "tests/flatten.test.js",
+        "added": 24,
+        "deleted": 0
+      }
+    ],
+    "shares": [
+      {
+        "language": "JavaScript",
+        "added": 77,
+        "deleted": 2
+      },
+      {
+        "language": "JSON",
+        "added": 11,
+        "deleted": 24
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "rows": [
+    {
+      "delta": {
+        "before": "lib/flatten.js",
+        "after": "lib/flatten.js",
+        "added": 51,
+        "deleted": 0
+      },
+      "description": "+51 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "package-lock.json",
+        "after": "package-lock.json",
+        "added": 11,
+        "deleted": 23
+      },
+      "description": "+11 added / -23 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "tests/flatten.test.js",
+        "after": "tests/flatten.test.js",
+        "added": 24,
+        "deleted": 0
+      },
+      "description": "+24 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "lib/parser.js",
+        "after": "lib/parser.js",
+        "added": 2,
+        "deleted": 2
+      },
+      "description": "+2 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "package.json",
+        "after": "package.json",
+        "added": 0,
+        "deleted": 1
+      },
+      "description": "+0 added / -1 removed",
+      "kind": "diff"
+    }
+  ],
+  "pages": [
+    {
+      "file": "files-001.png",
+      "paths": [
+        "lib/flatten.js",
+        "package-lock.json",
+        "tests/flatten.test.js",
+        "lib/parser.js",
+        "package.json"
+      ],
+      "sha256": "a07b52dd7e4d5424da88991ecfe0450cc3f8931b83d2d715649bf2d082fff9f6"
+    }
+  ],
+  "projection": {
+    "version": "file-pages/1",
+    "max_rows": 10
+  },
+  "palette_sha256": "df3607dacd40a0c4dbfb4b0053752953f4b40d060401fe4e42a3d842f6a8a15c",
+  "matplotlib": "3.11.2",
+  "description_inputs": {},
+  "intent_checked_at": null,
+  "model_calls": 0
+}
