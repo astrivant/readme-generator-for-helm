@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "github",
+      "provider": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "generator",
+      "kind": "project",
+      "label": "Helm metadata generator",
+      "path": "astrivant/readme-generator-for-helm",
+      "host": "github",
+      "url": "https://github.com/astrivant/readme-generator-for-helm"
+    },
+    {
+      "id": "main",
+      "kind": "branch",
+      "label": "main",
+      "parent": "generator",
+      "origin_project": "generator",
+      "host": "github",
+      "url": "https://github.com/astrivant/readme-generator-for-helm/tree/main"
+    },
+    {
+      "id": "repair",
+      "kind": "branch",
+      "label": "Bounded annotation flattening",
+      "parent": "generator",
+      "origin_project": "generator",
+      "host": "github",
+      "url": "https://github.com/astrivant/readme-generator-for-helm/compare/main...fix/flattened-values-dependency",
+      "work": "active"
+    }
+  ],
+  "links": [
+    {
+      "id": "repair-base",
+      "source": "repair",
+      "target": "main",
+      "kind": "based_on",
+      "evidence": "Explicit successor to the merged structural-schema work"
+    }
+  ]
+}
